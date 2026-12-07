@@ -1,0 +1,15 @@
+{
+  "name": "vpn-otp-watcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Windows background watcher for Medi Assist VPN Gmail OTPs",
+  "main": "src/watcher.js",
+  "scripts": {
+    "start": "node src/watcher.js",
+    "login": "node src/watcher.js --login",
+    "test": "node --test test/parser.test.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}
